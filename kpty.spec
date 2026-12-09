@@ -13,6 +13,7 @@ License: GPL
 Group: System/Libraries
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(KF5I18n)
 BuildRequires: cmake(KF5CoreAddons)
 BuildRequires: utempter-devel
